@@ -1,0 +1,9 @@
+h1 {
+    color: deeppink;
+    text-align: center;
+    margin-top: 10%;
+    font-family: cursive;
+}
+body {
+    background: linear-gradient(blue, green);
+}
